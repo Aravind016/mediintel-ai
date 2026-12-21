@@ -1,0 +1,1 @@
+# MediIntel AI Service package

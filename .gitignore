@@ -1,0 +1,35 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+**/.env
+!**/.env.example
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Java / Spring Boot
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# Python / FastAPI
+ai-service/.venv/
+ai-service/venv/
+ai-service/__pycache__/
+**/__pycache__/
+*.pyc
+ai-service/generated_reports/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Media / Demo Video
+*.mp4
+*.webm
