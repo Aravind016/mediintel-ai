@@ -16,4 +16,4 @@ COPY --from=builder /app/target/*.jar app.jar
 USER mediintel
 
 EXPOSE 8080
-ENTRYPOINT ["sh", "-c", "java -Xmx512m -jar /app/app.jar"]
+ENTRYPOINT ["sh", "-c", "java -Xmx300m -XX:MaxMetaspaceSize=128m -XX:+UseSerialGC -jar /app/app.jar"]
